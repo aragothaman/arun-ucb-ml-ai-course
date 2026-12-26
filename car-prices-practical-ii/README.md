@@ -2,7 +2,7 @@
 
 Analysis of ~426K Kaggle used-car listings to tell a used-car dealership which attributes drive price. Follows CRISP-DM.
 
-**Notebook:** [prompt_ii.ipynb](prompt_ii.ipynb)
+**Notebook:** [car-prices-prediction.ipynb](car-prices-prediction.ipynb)
 
 ## Data
 Download `vehicles.csv` (Kaggle used-cars dataset provided with the assignment) into `data/`. It is git-ignored because of its size.
