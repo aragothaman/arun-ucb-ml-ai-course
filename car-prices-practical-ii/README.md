@@ -13,10 +13,8 @@ Download `vehicles.csv` (Kaggle used-cars dataset provided with the assignment) 
 - Metric: RMSE on log price (primary), R², and MAE in dollars.
 
 ## Summary of findings
-_Fill in after running the notebook (see section 6 of the notebook):_
-## 6. Findings and Recommendations (for the dealership)
 
-> **TODO after running the notebook:** replace the bracketed items below with the numbers from the tables/plots above, then copy the same summary into `README.md`.
+## 6. Findings and Recommendations (for the dealership)
 
 ### What drives price
 The following are the top drivers of price (parameter and the corresponding drop after permutation importance test)
